@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MarkFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ad" data-ad-slot="banner_top" hidden></div>
+  <header>
+    <h1>MarkFlow</h1>
+    <p class="muted">Offline PDF to Markdown conversion</p>
+    <button id="ai-setup" type="button" title="Set up optional AI features">⚙ AI setup</button>
+  </header>
+  <main id="app">
+    <label for="file">Select files</label>
+    <input type="file" id="file" multiple />
+    <div id="output" aria-live="polite"></div>
+  </main>
+  <footer>
+    <div class="ad" data-ad-slot="banner_bottom" hidden></div>
+    <small class="muted">Private by design: works offline, no tracking.</small>
+  </footer>
+  <script src="ads.js" defer></script>
+  <script src="byok.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

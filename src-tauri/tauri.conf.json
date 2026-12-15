@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com; frame-src https: about:; connect-src 'self' ipc: http://ipc.localhost https:"
+    },
+    "windows": [
+      {
+        "height": 680,
+        "minHeight": 480,
+        "minWidth": 360,
+        "title": "MarkFlow",
+        "width": 920
+      }
+    ],
+    "withGlobalTauri": true
+  },
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "bundle": {
+    "active": true,
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "longDescription": "A portable document converter that transforms PDFs and images into clean Markdown format. Works entirely offline with no server requirements or installation needed.",
+    "shortDescription": "Offline PDF to Markdown conversion",
+    "targets": "all"
+  },
+  "identifier": "dev.forge.markflow",
+  "productName": "MarkFlow",
+  "version": "0.1.0"
+}
